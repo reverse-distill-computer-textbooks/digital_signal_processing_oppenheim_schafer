@@ -1,0 +1,67 @@
+[
+  {
+    "title": "Start here",
+    "file": "start.md",
+    "part": "Orientation"
+  },
+  {
+    "title": "Introduction: processing waveforms as data",
+    "file": "chapters/00-introduction.md",
+    "part": "Orientation"
+  },
+  {
+    "title": "1. Describe sequences and the systems that act on them",
+    "file": "chapters/01-discrete-time.md",
+    "part": "Models and transforms"
+  },
+  {
+    "title": "2. Use complex radius as well as frequency",
+    "file": "chapters/02-z-transform.md",
+    "part": "Models and transforms"
+  },
+  {
+    "title": "3. Work with finite Fourier data and periodic models",
+    "file": "chapters/03-dft.md",
+    "part": "Models and transforms"
+  },
+  {
+    "title": "4. Turn a filter equation into a realizable network",
+    "file": "chapters/04-filter-structures.md",
+    "part": "Filter and transform design"
+  },
+  {
+    "title": "5. Choose a digital filter that meets a specification",
+    "file": "chapters/05-filter-design.md",
+    "part": "Filter and transform design"
+  },
+  {
+    "title": "6. Choose a DFT computation by the outputs you need",
+    "file": "chapters/06-transform-algorithms.md",
+    "part": "Filter and transform design"
+  },
+  {
+    "title": "7. When spectral components determine one another",
+    "file": "chapters/07-hilbert-relations.md",
+    "part": "Advanced applications"
+  },
+  {
+    "title": "8. Describe signals by their statistics",
+    "file": "chapters/08-random-signals.md",
+    "part": "Advanced applications"
+  },
+  {
+    "title": "9. Budget precision before committing to registers",
+    "file": "chapters/09-finite-precision.md",
+    "part": "Advanced applications"
+  },
+  {
+    "title": "10. Separate components that do not add",
+    "file": "chapters/10-homomorphic-processing.md",
+    "part": "Advanced applications"
+  },
+  {
+    "title": "11. Estimate power distribution from a finite record",
+    "file": "chapters/11-spectrum-estimation.md",
+    "part": "Advanced applications"
+  }
+]

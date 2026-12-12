@@ -1,0 +1,15 @@
+# Chapter index
+
+- [Start here](start.md)
+- [Introduction: processing waveforms as data](chapters/00-introduction.md)
+- [1. Describe sequences and the systems that act on them](chapters/01-discrete-time.md)
+- [2. Use complex radius as well as frequency](chapters/02-z-transform.md)
+- [3. Work with finite Fourier data and periodic models](chapters/03-dft.md)
+- [4. Turn a filter equation into a realizable network](chapters/04-filter-structures.md)
+- [5. Choose a digital filter that meets a specification](chapters/05-filter-design.md)
+- [6. Choose a DFT computation by the outputs you need](chapters/06-transform-algorithms.md)
+- [7. When spectral components determine one another](chapters/07-hilbert-relations.md)
+- [8. Describe signals by their statistics](chapters/08-random-signals.md)
+- [9. Budget precision before committing to registers](chapters/09-finite-precision.md)
+- [10. Separate components that do not add](chapters/10-homomorphic-processing.md)
+- [11. Estimate power distribution from a finite record](chapters/11-spectrum-estimation.md)

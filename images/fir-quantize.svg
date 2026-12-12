@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 207" role="img" aria-labelledby="t d">
+<title id="t">Keep precision until the end of a three-tap dot product</title><desc id="d">Three current and delayed sample values are multiplied by 3, 5, and 2. One wide sum is scaled and rounded, then saturated to eight bits.</desc>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3 0 6z" fill="#365568"/></marker></defs><rect width="640" height="207" rx="13" fill="#f3f8fc"/>
+<g fill="#e1effb" stroke="#336a9a"><rect x="19" y="25" width="137" height="32" rx="6"/><rect x="19" y="86" width="137" height="32" rx="6"/><rect x="19" y="147" width="137" height="32" rx="6"/><rect x="215" y="85" width="86" height="34" rx="6"/><rect x="354" y="85" width="126" height="34" rx="6"/><rect x="528" y="85" width="96" height="34" rx="6"/></g>
+<g stroke="#365568" stroke-width="2" fill="none" marker-end="url(#a)"><path d="M156 41H183V93H214"/><path d="M156 102H214"/><path d="M156 163H183V111H214"/><path d="M301 102H353"/><path d="M480 102H527"/></g>
+<g text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" fill="#163650"><text x="88" y="46">3 × current</text><text x="88" y="107">5 × prior</text><text x="88" y="168">2 × two back</text><text x="258" y="107">wide sum</text><text x="417" y="107">÷ 8 and quantize</text><text x="576" y="107">clip to int8</text></g>
+</svg>
